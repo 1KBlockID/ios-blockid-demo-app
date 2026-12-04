@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/1KBlockID/ios-blockidsdk",
       "state" : {
-        "revision" : "173f7bc5eca08cc26086b5f2971868de31ccbb50",
-        "version" : "1.30.80"
+        "revision" : "5af476296dbeff35a38aadbf192b68d607c953cd",
+        "version" : "1.30.90-main-sdk"
       }
     },
     {
