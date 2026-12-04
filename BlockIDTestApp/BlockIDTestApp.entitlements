@@ -6,7 +6,7 @@
 	<string>development</string>
 	<key>com.apple.developer.associated-domains</key>
 	<array>
-		<string>webcredentials:blockid-dev.1kosmos.net</string>
+		<string>webcredentials:dev-client.1kosmos.net</string>
 		<string>webcredentials:uat-client.1kosmos.net</string>
 		<string>webcredentials:omega-client.1kosmos.net</string>
 		<string>webcredentials:omega-root.1kosmos.net</string>
